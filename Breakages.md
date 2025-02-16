@@ -4,5 +4,5 @@ So I created this list of incidents related to compiler updates, OS updates, git
 * 2025-02-16 upload_artifact@v3 stopped working, requiring an update to v4.
   * Fix: change the version [done](https://github.com/gameraccoon/tank-game/commit/1737f38e4621b82fd7c3c26d9d641666de2feb44)
 * on the Ubuntu version that actions are running SDL2_mixer can't link fluidsynth anymore.
-  * Fix: investigation ongoing
+  * Fix: apparently something changed in Ubuntu and lib-fluidsynth is not enough for linking, full fluidsynth needs to be installed. A [fix](https://github.com/gameraccoon/tank-game/commit/bac32a201a8c405045bbb7b734891cbdb88e6a73) is applied only for the project, github action of SDL_mixer would need to be patched as well
 
